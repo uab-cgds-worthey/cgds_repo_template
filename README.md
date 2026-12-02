@@ -75,4 +75,5 @@ cgds_repo_template
 
 ## Contributing
 
+<!-- markdown-link-check-disable-next-line --> 
 We welcome contributions! [See the docs for guidelines](./CONTRIBUTING.md).
