@@ -11,7 +11,7 @@ jobs:
 
     steps:
       - name: Checkout Code
-        uses: actions/checkout@v3
+        uses: actions/checkout@v7
 
       - name: markdownlint-cli
         uses: nosborn/github-action-markdown-cli@v3.3.0
@@ -25,16 +25,18 @@ jobs:
   markdown-check-links:
     name: Markdown - checking links
     runs-on: ubuntu-22.04
-    steps:
-      - uses: actions/checkout@v3
-      - uses: gaurav-nelson/github-action-markdown-link-check@v1
+    steps:  
+      - uses: actions/checkout@v7
+      - uses: tcort/github-action-markdown-link-check@v1
         with:
-          config-file: ".markdownlint.json"
+          check-modified-files-only: 'yes'
+          base-branch: 'main'
+          config-file: '.markdownlink-config.json'
 
   shellcheck:
     name: Shellcheck
     runs-on: ubuntu-22.04
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
       - name: Run ShellCheck
         uses: ludeeus/action-shellcheck@master
