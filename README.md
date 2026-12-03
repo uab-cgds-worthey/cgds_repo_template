@@ -1,6 +1,8 @@
 # CGDS Repository Template [:pencil2: Edit this title]
 
 <!-- markdown-link-check-disable -->
+<!-- Replace the HTTP links below for the CI/CD badge of the GitHub  linting workflow for the templated repository -->
+<!-- Delete the markdown-link-check-disable html comments for this badge for public repositories -->
 [![Perform linting -
 Markdown](https://github.com/uab-cgds-worthey/cgds_repo_template/actions/workflows/linting.yml/badge.svg)](https://github.com/uab-cgds-worthey/cgds_repo_template/actions/workflows/linting.yml)
 <!-- markdown-link-check-enable -->
@@ -75,5 +77,4 @@ cgds_repo_template
 
 ## Contributing
 
-<!-- markdown-link-check-disable-next-line -->
 We welcome contributions! [See the docs for guidelines](./CONTRIBUTING.md).
