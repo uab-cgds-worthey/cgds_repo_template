@@ -2,7 +2,7 @@
 
 <!-- markdown-link-check-disable -->
 [![Perform linting -
-Markdown](https://github.com/uab-cgds-worthey/cgds_repo_template/actions/workflows/linting.yml/badge.svg)](https://github.com/uab-cgds-worthey/cgds_repo_template/actions/workflows/linting.yml)
+Shell, Markdown, Markdown links](../../actions/workflows/linting.yml/badge.svg)](../../actions/workflows/linting.yml)
 <!-- markdown-link-check-enable -->
 
 :pencil2: Add description of the project here.
