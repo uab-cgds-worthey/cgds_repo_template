@@ -1,7 +1,7 @@
 # CGDS Repository Template [:pencil2: Edit this title]
 
 [![Perform linting -
-Shell, Markdown, Markdown links](../../.github/workflows/linting.yml/badge.svg)](../../.github/workflows/linting.yml)
+Shell, Markdown, Markdown links](../../actions/workflows/linting.yml/badge.svg)](../../actions/workflows/linting.yml)
 
 :pencil2: Add description of the project here.
 
