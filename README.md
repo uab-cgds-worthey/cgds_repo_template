@@ -1,7 +1,9 @@
 # CGDS Repository Template [:pencil2: Edit this title]
 
+<!-- markdown-link-check-disable -->
 [![Perform linting -
 Shell, Markdown, Markdown links](../../actions/workflows/linting.yml/badge.svg)](../../actions/workflows/linting.yml)
+<!-- markdown-link-check-enable -->
 
 :pencil2: Add description of the project here.
 
